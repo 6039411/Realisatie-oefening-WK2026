@@ -6,6 +6,7 @@ abstract class User {
     protected $wachtwoord;
     protected $voornaam;
     protected $achternaam;
+    protected $rol;
 
 
     public function __construct($id, $email, $wachtwoord, $voornaam, $achternaam) {
@@ -39,6 +40,10 @@ abstract class User {
     
 public function login() {
 
+}
+
+public function logout() {
+    
 }
 
 public function editProfile() {

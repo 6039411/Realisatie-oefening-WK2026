@@ -1,8 +1,9 @@
 <?php
 class Stadion {
-    public $stadionid;
+    public $id;
     public $naam;
-    public $locatie;
+    public $plaats;
+    public $land;
     public $capaciteit;
 
 }

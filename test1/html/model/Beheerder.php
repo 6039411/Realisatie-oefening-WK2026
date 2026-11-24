@@ -7,12 +7,27 @@ class Beheerder extends User {
     public function approveSupporter($supporterId) {
         // Logica om een supporter goed te keuren
     }
+    public function rejectSupporter($supporterId) {
+        // Logica om een supporter af te wijzen
+    }
 
-    public function assignFanID() {
-        // Logica om een fan-ID toe te wijzen
+    public function manageUsers() {
+
     }
 
     public function manageMatches() {
+
+    }
+
+    public function manageStadiums() {
+
+    }
+
+    public function manageTeams() {
+
+    }
+
+    public function managePoules() {
 
     }
     
@@ -20,31 +35,7 @@ class Beheerder extends User {
 
     }
 
-    public function approveRejectRefereeRequests() {
-
-    }
-
-    public function createScheidsrechter() {
-
-    }
-
-    public function updateScheidsrechter() {
-
-    }
-
-    public function deleteScheidsrechter() {
-
-    }
-    
-    public function createstadion() {
-
-    }
-
-    public function updatestadion() {
-
-    }
-
-    public function deletestadion() {
+    public function approveRequest() {
 
     }
 }

@@ -1,6 +1,7 @@
 <?php
 class Scheidsrechter extends User {
-    private $beschikbaarheid;   
+    private $beschikbaarheid;
+    private $nationaliteit;   
 
     public function __construct($id, $email, $wachtwoord, $voornaam, $achternaam) {
         parent::__construct($id, $email, $wachtwoord, $voornaam, $achternaam);
@@ -9,16 +10,24 @@ class Scheidsrechter extends User {
     public function getBeschikbaarheid() {
         return $this->beschikbaarheid;
     }
+    
+    public function getNationaliteit() {
+        return $this->nationaliteit;
+    }
 
-    public function viewScheduledMatches() {
+    public function viewSchedule() {
         // Implementation for viewing scheduled matches
+    }
+
+    public function requestMatch() {
+
     }
 
     public function rejectMatch() {
 
     }
 
-    public function requestOffiate() {
+    public function submitMatchReport() {
 
     }
     

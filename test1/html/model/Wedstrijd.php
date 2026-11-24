@@ -1,24 +1,17 @@
 <?php
 class Wedstrijd {
-    public $wedstrijdid;
+    public $id;
     public $datum;
     public $tijd;
-    public $poule;
-    public $locatie;
     public $status;
-    public $stadionid;
+    public $ticketCapaciteit;
 
-    public function __construct($wedstrijdid, $datum, $tijd, $poule, $locatie, $status, $stadionid) {
-        $this->wedstrijdid = $wedstrijdid;
+    public function __construct($id, $datum, $tijd, $ticketCapaciteit, $status) {
+        $this->id = $id;
         $this->datum = $datum;
         $this->tijd = $tijd;
-        $this->poule = $poule;
-        $this->locatie = $locatie;
         $this->status = $status;
-        $this->stadionid = $stadionid;
+        $this->ticketCapaciteit = $ticketCapaciteit;
     }
 
-    public function assignReferee($scheidsrechterId) {
-        // Implementation for assigning a referee to the match
-    }
 }
